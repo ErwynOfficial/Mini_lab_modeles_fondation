@@ -27,7 +27,7 @@ python -m pip install opencv-python matplotlib jupyter
 ## Modèles et bibliothèques
 
 | Modèle | Bibliothèque conseillée | Idée et usages |
-|---|---|---|
+
 | **DINOv2** | `transformers` (Hugging Face) ou PyTorch Hub | Vision auto-supervisée : le modèle apprend des représentations visuelles à partir d'images sans étiquettes humaines. Utile pour extraire des caractéristiques, comparer des régions, faire de la recherche d'images ou initialiser une tâche. Exemple de modèle HF : `facebook/dinov2-base`. |
 | **DINOv3** | `transformers` (version 4.56.0 ou ultérieure) ou dépôt PyTorch officiel | Nouvelle génération de DINO, conçue pour produire des caractéristiques visuelles riches, y compris au niveau des patches. Pratique pour similarité, localisation et transfert vers d'autres tâches. Les poids officiels peuvent nécessiter une demande d'accès et l'acceptation de conditions. |
 | **SAM (SAM 1)** | Paquet officiel `segment-anything` de Meta, avec PyTorch | Segmentation guidée par des points ou une boîte : le modèle renvoie le masque de l'objet demandé; il peut aussi proposer des masques automatiquement. Il faut télécharger un checkpoint séparément. SAM 1 vise les images; **SAM 2** est une variante distincte qui prend aussi en charge la vidéo. |
