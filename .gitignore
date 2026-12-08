@@ -1,3 +1,19 @@
 .venv/
 __pycache__/
 *.py[cod]
+.ipynb_checkpoints/
+
+# Rien de lourd dans Git : tout ça vit sur le Drive partagé
+data/
+MSTAR/
+embeddings/
+masques_sam/
+poids/
+resultats/
+figures/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.zip

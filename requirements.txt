@@ -1,0 +1,12 @@
+# Sur Colab, torch / torchvision / transformers / scikit-learn / matplotlib / pandas
+# sont déjà installés : seuls segment-anything et gradio sont à ajouter.
+# En local, installer d'abord torch et torchvision depuis pytorch.org (CPU ou CUDA).
+torch
+torchvision
+transformers>=4.40
+scikit-learn
+matplotlib
+pandas
+pillow
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+gradio
